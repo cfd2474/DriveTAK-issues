@@ -1,0 +1,59 @@
+name: Bug report
+description: Something crashed, looks wrong, or does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing! This repo is **public**: do not post server addresses, passwords, certificates, API keys or sensitive locations.
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Which DriveTAK
+      options:
+        - "DriveTAK: ATAK Plugin Edition"
+        - DriveTAK app
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+      placeholder: |
+        1. Started Bloodhound to a teammate from the car screen
+        2. Expected turn-by-turn to start
+        3. The route line showed, but no turn card
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model and Android version
+      placeholder: Samsung S25 Ultra, Android 16
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Car or head unit
+      placeholder: 2023 Toyota Tacoma / Pioneer DMH-W4660NEX
+  - type: input
+    id: versions
+    attributes:
+      label: ATAK, VNS and DriveTAK versions
+      description: "DriveTAK version: ATAK → Plugins, or Play Store → DriveTAK → About."
+      placeholder: ATAK 5.8.0.4, VNS 4.2, DriveTAK 0.5.5
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often
+      options:
+        - Every time
+        - Sometimes
+        - Once
+  - type: textarea
+    id: extra
+    attributes:
+      label: Photos, logs or anything else
+      description: Drag photos here. Take car-screen photos only as a passenger or while parked.

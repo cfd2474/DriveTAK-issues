@@ -1,0 +1,28 @@
+name: Feature request / feedback
+description: An idea, a suggestion, or "this feels clunky"
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Anything goes: "this button is in a weird spot" is useful feedback. This repo is **public**, so keep sensitive details out.
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Which DriveTAK
+      options:
+        - "DriveTAK: ATAK Plugin Edition"
+        - DriveTAK app
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or feedback
+      description: What would you change, and why? What were you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Photos or anything else
